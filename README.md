@@ -84,6 +84,8 @@ Le livrable est un **blog** traitant de votre domaine de veille, généré avec 
 
 **À rendre pour ce cours**
 - Liste des canaux et émetteur·ices
+- Définition du classement
+- Première description de votre système
 - Trouver 3 signaux
 - Avoir trouvé un signal d'une entreprise phare du domaine
 
