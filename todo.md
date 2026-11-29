@@ -112,8 +112,8 @@
 
 - [x] Ajouter la notion de signaux
 
-- [ ] Revoir l'ordre des slides pour être cohérent avec le programme
-- [ ] Diviser en 5 slides html + 1 slides pour le cours 2
-- [ ] Creer le readme du cours (inspiration de appmedia)
+- [x] Revoir l'ordre des slides pour être cohérent avec le programme
+- [x] Diviser en 5 slides html + 1 slides pour le cours 2
+- [x] Creer le readme du cours (inspiration de appmedia)
 - [ ] Revoir le process d'automation de veille (ajouter 2026)
  
