@@ -11,6 +11,28 @@
 		<link rel="stylesheet" href="dist/theme/zufrieden.css" id="theme">
 		<!-- Theme used for syntax highlighting of code -->
 		<link rel="stylesheet" href="plugin/highlight/monokai.css" />
+		<style>
+			/* Footer fixe pour revenir à la page d'accueil du lab */
+			.lab-footer{
+				position: absolute;
+				left: 1em;
+				bottom: 1em;
+				z-index: 30;
+				font-size: 0.5em;
+			}
+			.lab-footer a{
+				color: inherit;
+				opacity: 0.6;
+				text-decoration: none;
+			}
+			.lab-footer a:hover{
+				opacity: 1;
+				text-decoration: underline;
+			}
+			@media print{
+				.lab-footer{ display: none; }
+			}
+		</style>
 	</head>
 	<body>
 		<svg xmlns="//www.w3.org/2000/svg" version="1.1" class="svg-filters" style="display:none;">
@@ -1331,6 +1353,8 @@
 				</section>
 
 			</div>
+			<!-- Footer fixe, hors de .slides (cf. hakimel/reveal.js#806) -->
+			<div class="lab-footer"><a href="index.html">🧪 Lab veille tech</a></div>
 		</div>
 
 

@@ -133,10 +133,13 @@ Le livrable est un **blog** traitant de votre domaine de veille, généré avec 
 5. ⏳ **L'épreuve du temps** — Prendre du recul sur les signaux : comprendre les vitesses d'évolution technologique et lire les courbes d'évolution pour distinguer tendance de fond et effet de mode.
 6. 💡 **Exploitation** — Transformer les signaux en valeur : les analyser, les partager (blog) et les expérimenter pour en tirer un avantage dans son domaine.
 
-## How to run the slides
-- Open index.html, and enjoy
-- Wanna use more energy, use Javascript
-  - install [bun](https://bun.sh) then
+## Consulter le lab
+
+- Ouvrir `index.html` : page d'accueil du lab (description, critères d'évaluation, programme)
+- Les slides de chaque cours : `lab_1.html` à `lab_5.html` (+ `lab_2_oral.html` pour les présentations orales)
+- Depuis les slides, le lien « 🧪 Lab veille tech » en bas à gauche ramène à la page d'accueil
+- Envie de dépenser plus d'énergie ? Utilisez JavaScript :
+  - installer [bun](https://bun.sh), puis
   - `bun install`
   - `bun start`
-  - go to localhost/
+  - aller sur localhost/
