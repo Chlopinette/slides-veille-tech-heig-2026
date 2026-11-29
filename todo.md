@@ -3,7 +3,7 @@
 - [x] Revoir la description de l'évaluation
 
 ✅ 20 % — Compréhension et argumentation
-	✅ Les deux mini-tests vérifient la compréhension des notions théoriques vues en cours.
+	✅ un mini-test vérifie la compréhension des notions théoriques vues en cours.
 	✅ Les réponses montrent la capacité à mobiliser une information issue de sa veille pour argumenter et situer une entreprise ou un signal par rapport à un domaine professionnel.
 	✅ L’argumentation relie le signal à la conclusion avancée et distingue ce qu’il permet — ou non — d’affirmer.
 ✅ 70 % — Contenu du blog et démarche de veille
