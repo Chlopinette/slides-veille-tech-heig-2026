@@ -1,0 +1,1021 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+		<title>Lab 3/5 - Veille technologique - HEIG-VD - COMEM - Marc Friederich</title>
+		<meta name="description" content="Contenu du module Laboratoire Veille Technologique - donné par Marc Friederich dans le cadre de la formation COMEM à la HEIG-VD">
+		<link rel="stylesheet" href="dist/reset.css">
+		<link rel="stylesheet" href="dist/reveal.css">
+		<!-- <link rel="stylesheet" href="dist/theme/black.css" /> -->
+		<link rel="stylesheet" href="dist/theme/zufrieden.css" id="theme">
+		<!-- Theme used for syntax highlighting of code -->
+		<link rel="stylesheet" href="plugin/highlight/monokai.css" />
+	</head>
+	<body>
+		<svg xmlns="//www.w3.org/2000/svg" version="1.1" class="svg-filters" style="display:none;">
+		  <defs>
+			<filter id="marker-shape">
+			  <feTurbulence type="fractalNoise" baseFrequency="0 0.15" numOctaves="1" result="warp" />
+			  <feDisplacementMap xChannelSelector="R" yChannelSelector="G" scale="30" in="SourceGraphic" in2="warp" />
+			</filter>
+		  </defs>
+		</svg>
+		<div class="reveal">
+			<div class="slides">
+				<!-- # Lab 3/5 -->
+				<section>
+					<section>
+						<h1>Laboratoire<span style="font-size:0.6em;">🧪</span></h1>
+						<marquee scrollamount="20"><h3>Veille technologique — Veille technologique — Veille technologique</h3></marquee>
+						<h2>Lab 3/5</h2>
+						<p>M53 – HEIG-VD - COMEM — 14 décembre</p>
+						<p>⛄️ Marc Friederich</p>
+					</section>
+					<section>
+						<table style="font-size:0.5em;">
+							<tr>
+								<td width="30%"><h4>À rendre pour ce cours</h4></td>
+								<td>
+									✅ Lister canaux et émetteur·ices<br/>
+									✅ Définition du classement<br/>
+									✅ Première description de votre système<br/>
+									✅ Trouver 3 signaux<br/>
+									✅ Avoir trouvé un signal d'une entreprise phare du domaine<br/>
+								</td>
+							</tr>
+							<tr>
+								<td><h4>Programme</h4></td>
+								<td>
+									Évaluation écrite<br/>
+									Mise en place de votre site statique<br/>
+									GitHub Actions, GitHub Pages<br/>
+									Enjeux<br/>
+								</td>
+							</tr>
+							<tr>
+								<td><h4>Objectifs</h4></td>
+								<td>
+									Comprendre les enjeux de la dette technique<br/>
+									Mettre en place le site Hugo<br/>
+								</td>
+							</tr>
+							<tr>
+								<td><h4>Definition of Done</h4></td>
+								<td>
+									✅ Site en place<br/>
+								</td>
+							</tr>
+						</table>
+					</section>
+				</section>
+
+				
+				
+				<section>
+					<section>
+						<h2>Welcome 🤗<br/> back back back</h2>
+						<aside class="notes">
+							Retour du laboratoire.<br/>
+							3ieme cours sur 5.<br/>
+							à la pause, on aura fait la moitié du laboratoire
+						</aside>
+					</section>
+					<section>
+						<h3>Qu'avez-vous appris <br/>de plus important ?</h3>
+						<aside class="notes">
+							pourquoi x5
+						</aside>
+					</section>
+					<section>
+						<h2>Au menu 👨🏻‍🍳</h2>
+						<ol class="steps">
+							<li class="fragment fade-up">
+								<span class="step-icon">📝</span>
+								<strong class="step-name">Évaluation écrite</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🤖</span>
+								<strong class="step-name">LLM pour apprendre</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🫣</span>
+								<strong class="step-name">Coder</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🌏</span>
+								<strong class="step-name">Déployer</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">💸</span>
+								<strong class="step-name">Enjeux</strong>
+							</li>
+						</ol>
+						<aside class="notes">
+							Aujourd'hui : <br/>
+							Mini-test écrit<br/>
+							Utiliser les LLM pour apprendre (exercice non noté)<br/>
+							Choisir votre SSG pour générer votre site web<br/>
+							Le déployer gratuitement sur Github pages<br/>
+							Les enjeux : dette technique, frugalité et longévité du site
+						</aside>
+					</section>
+					<section>
+						<h2>Questions ?</h2>
+					</section>
+				</section>
+
+				<!-- ## Évaluation écrite -->
+				<section data-background-color="#b300f9">
+					<h1>📝</h1>
+					<h2>Évaluation écrite</h2>
+					<aside class="notes">
+						Mini-test : compréhension des notions théoriques + mobiliser un signal de sa veille pour argumenter.
+					</aside>
+				</section>
+
+
+				<!-- ## LLM pour apprendre (exercice formatif, non noté) -->
+				<section>
+					<section>
+						<h2>LLM/IA/Chatbot</h2>
+						<h3>Aide ou entrave à l'apprentissage ?</h3>
+						<aside class="notes">
+						Livrable article de réflexion personnelle sur : comment utiliser les LLM pour mieux apprendre et comment ces aides/outils entrave votre acquisition des compétences	
+						</aside>
+					</section>
+					<section>
+						<h3>Mémoriser/apprendre</h3>
+						<ol class="steps">
+							<li class="fragment fade-up">
+								<span class="step-icon">🔁</span>
+								<strong class="step-name">Répétition</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🤦</span>
+								<strong class="step-name">Essais-erreurs</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🤔</span>
+								<strong class="step-name">Réflexion</strong>
+							</li>
+						</ol>
+						<aside class="notes">
+							•	<strong>Répétition et pratique régulière</strong>
+							<br/>•	Observation et imitation
+							<br/>•	Enseignement formel et instruction
+							<br/>•	<strong>Expérimentation et essais-erreurs</strong>
+							<br/>•	<strong>Réflexion et auto-évaluation</strong>
+							<br/>•	Utilisation des ressources comme livres et vidéos
+							<br/>•	Collaboration et échange avec les autres
+						</aside>
+					</section>
+					<section>
+						<h3>⚠️ L'utilisation des LLM</h3>
+						<ol class="steps">
+							<li class="fragment fade-up">
+								<span class="step-icon">💊</span>
+								<strong class="step-name">Dépendance</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🧠</span>
+								<strong class="step-name">Moindre effort</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🤥</span>
+								<strong class="step-name">Biais</strong>
+							</li>
+						</ol>
+						<aside class="notes">
+							Encouragement à la dépendance plutôt qu'à l'auto-réflexion<br/>
+							Offrant des réponses immédiates qui peuvent réduire l'effort de recherche personnelle<br/>
+							Risque d'information inexacte ou biaisée si non vérifiée
+						</aside>
+					</section>
+					<section data-background="src/llm_use_gps.jpeg" data-background-size="cover">
+						<aside class="notes">
+							Exemple avec le GPS, qui nous a enlevé le besoin de savoir nous orienter<br/>
+							Comment utiliser l'outil pour nous aider à apprendre
+						</aside>
+					</section>
+					<section>
+						<h2>Comment utiliser intelligemment les LLM pour vous former dans votre domaine ?</h2>
+						<aside class="notes">
+							C'est la question à laquelle votre article doit répondre
+						</aside>
+					</section>
+					<section>
+						<ul>
+							<li class="fragment">
+								Quels dangers d'utiliser Claude/ChatGPT/... pour me former dans mon domaine ?
+							</li>
+							<li class="fragment">
+								Quelles techniques pour m'assurer d'apprendre&nbsp;?
+							</li>
+							<li class="fragment">
+								Comment les mettre en oeuvre ?
+							</li>
+							<li class="fragment">
+								Quel constat actuel sur ma formation ?
+							</li>
+						</ul>
+					</section>
+					<section>
+						<h4>Questions sur cette partie du rendu ?</h4>
+					</section>
+
+				</section>
+
+				<section>
+					<section>
+						<h1>Site statique</h1>
+					</section>
+					<section>
+						<h2>	
+							<span class="step-icon">🧪</span><br/>
+							Lab
+						</h2>
+					</section>
+						
+					<section data-background="src/veille_static_0.png" data-background-size="contain">
+						<aside class="notes">
+							<p>Un comble pour Antistatique</p>
+						</aside>
+					</section>
+					<section data-background="src/veille_static_1.png" data-background-size="contain">
+						<aside class="notes">
+							<p>Article de 2013 sur les générateurs de site statiques</p>
+						</aside>
+					</section>
+					<section data-background="src/veille_static_2.png" data-background-size="contain">
+						<aside class="notes">
+							<p>Un trend qui prend, pourquoi ?</p>
+						</aside>
+					</section>
+					<section>
+						<ul>
+							<li class="fragment fade-up">Sécurité</li>
+							<li class="fragment fade-up">Performances</li>
+							<li class="fragment fade-up">Resilience</li>
+							<li class="fragment fade-up">Simplicité</li>
+						</ul>
+						<aside class="notes">
+							<p>
+								Sécurité, perf, simplicité car, une fois le site généré, ce soit simplement des fichiers HTML/CSS/JS<br/>
+								Resilience, car une fois le site généré il peut être gardé pour toujours
+							</p>
+							<ul>
+								<li>
+									<a href="https://dev.to/chrisrhymes/why-use-a-static-site-generator-2e53#:~:text=A%20static%20site%20generator%20gives,by%20the%20page%20builder%20tool.">
+										https://dev.to/chrisrhymes/why-use-a-static-site-generator-2e53#:~:text=A%20static%20site%20generator%20gives,by%20the%20page%20builder%20tool.
+									</a>
+								</li>
+								<li>
+									<a href="https://gohugo.io/about/benefits/">
+										https://gohugo.io/about/benefits/
+									</a>
+								</li>
+								<li>
+									<a href="https://dotcms.com/blog/post/the-resurgence-of-static">
+										https://dotcms.com/blog/post/the-resurgence-of-static
+									</a>
+								</li>
+								<li>
+									<a href="https://jamstack.org/generators/hugo/">
+										https://jamstack.org/generators/hugo/
+									</a>
+								</li>
+							</ul>							
+						</aside>
+					</section>
+					<section>
+						
+						<ol class="steps">
+							<li class="fragment fade-up">
+								<span class="step-icon">🗃️</span>
+								<strong class="step-name">Contenu en .md</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🎨</span>
+								<strong class="step-name">Thème</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🎰</span>
+								<strong class="step-name">Compliation</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🚢</span>
+								<strong class="step-name">Déploiement</strong>
+							</li>
+						</ol>
+						<aside class="notes">
+						<h3>Comment ça fonctionne ?</h3>
+							4 étapes <br/>
+							
+						</aside>
+					</section>
+					<section data-background="src/veille_lab_hugo_4.png" data-background-size="contain">
+						<aside class="notes">
+							<p>Utilisation de HUGO.</p>
+							<p>Qui a déjà entendu parlé ?</p>
+							<p>Langage Go, conçu pour la rapidité</p>
+						</aside>
+					</section>
+					<section data-background="src/veille_go.png" data-background-size="contain">
+						<aside class="notes">
+							GoLang
+						</aside>
+					</section>
+					<section data-background="src/veille_hugo_features.png" data-background-size="contain">
+						<aside class="notes">
+							features
+						</aside>
+					</section>
+					<section data-background="src/veille_lab_hugo_3.png" data-background-size="contain">
+						<aside class="notes">
+							Pourquoi vous imposer HUGO ?<br/>
+							Pour vous faire découvrir un nouvel environnement, celui de Golang<br/>
+							Parce que la documentation est bien faite.
+						</aside>
+					</section>
+					<section data-background="src/veille_lab_hugo_1.png" data-background-size="contain">
+						<aside class="notes">
+							Parce que c'est rapide, à tel point que vous n'aurez plus envie d'utiliser les solutions en JavaScript :-P<br/>
+						</aside>
+					</section>
+					<section data-background="src/veille_lab_hugo_2.png" data-background-size="contain">
+						<aside class="notes">
+							C'est parti !
+						</aside>
+					</section>
+					<section>
+						<pre><code data-line-numbers="2-3|4|5|9|10|11">
+monsite/
+├── archetypes/
+│   └── default.md
+├── assets/
+├── content/
+├── data/
+├── layouts/
+├── public/
+├── static/
+├── themes/
+└── hugo.toml
+						</code></pre>								
+					</section>
+					<section>
+						<pre><code data-line-numbers="1|2|4-17">➜  zufrieden git:(source) hugo
+Start building sites … 
+
+                   |  EN   
+-------------------+-------
+  Pages            | 2869  
+  Paginator pages  |   26  
+  Non-page files   |   90  
+  Static files     |   69  
+  Processed images |    0  
+  Aliases          |    1  
+  Sitemaps         |    1  
+  Cleaned          |    0  
+
+Total in 860 ms </code></pre>							
+					</section>
+					<section>
+						<pre><code data-line-numbers="1|2|3-6">➜  zufrieden git:(source) hugo serve
+Start building sites … 
+					
+Web Server is available at http://localhost:1313/ (bind address 127.0.0.1)
+Press Ctrl+C to stop</code></pre>							
+					</section>
+					<section data-background-image="src/hugo_new_site.gif" data-background-size="contain" data-background-color="white">
+						<aside class="notes">
+							Créer un site avec hugo, une seule ligne
+						</aside>
+					</section>
+					<section data-background-image="src/hugo_themes.png" data-background-size="contain">
+						<aside class="notes">
+							Choisir un thème, comment choisir :-)
+						</aside>
+					</section>
+					<section data-background-image="src/wrong-font.jpeg" data-background-size="cover">
+						<h2><mark>Cohérence avec votre domaine</mark></h2>
+						<aside class="notes">
+							Choisissez un thème qui correspond à votre domaine !
+						</aside>
+					</section>
+					<section>
+						<h2>Comment choisir un outil/logiciel/framework/CMS/theme ?</h2>
+						<aside class="notes">
+							Quels sont les critères pour choisir le bon thème Hugo ?<br/>
+						</aside>
+					</section>
+					<section>
+						<ol class="steps">
+							<li class="fragment fade-up">
+								<span class="step-icon">🥰</span>
+								<strong class="step-name">Communauté</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">💉</span>
+								<strong class="step-name">Dépendances</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🎨</span>
+								<strong class="step-name">Design</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🚢</span>
+								<strong class="step-name">Quantité de code</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">📟</span>
+								<strong class="step-name">Derniers commit</strong>
+							</li>
+						</ol>
+					</section>
+					<section>
+						<div class="r-stack">
+						<img src="src/hugo_theme_choose_1.png"   />
+						<img src="src/hugo_theme_choose_2.png"  class="fragment fade-up" />
+						<img src="src/hugo_theme_choose_3.png"  class="fragment fade-up" />
+						<img src="src/hugo_theme_choose_4.png"  class="fragment fade-up" />
+						<img src="src/hugo_theme_choose_5.png"  class="fragment fade-up" />
+						<img src="src/hugo_theme_choose_6.png"  class="fragment fade-in" />
+						</div>
+						<aside class="notes">
+							Il manque un truc ???
+						</aside>
+					</section>
+					<section>
+						<style>							
+							.tree {
+							  /* margin: 18px; */
+							  padding: 0;
+							  font-size:70%;
+							}
+							.tree:not(:empty):before, .tree:not(:empty):after,
+							.tree ul:not(:empty):before, .tree ul:not(:empty):after,
+							.tree li:not(:empty):before, .tree li:not(:empty):after {
+							  display: block;
+							  position: absolute;
+							  content: "";
+							}
+							.tree ul, .tree li {
+							  position: relative;
+							  margin: 0;
+							  padding: 0;
+							}
+							.tree li {
+							  list-style: none;
+							}
+							.tree li > div {
+							  background-color: #ffffff55;
+							  /* color: #222; */
+							  padding: 5px;
+							  display: inline-block;
+							}
+							.tree.horizontal li {
+							  display: flex;
+							  align-items: center;
+							  margin-left: 24px;
+							}
+							.tree.horizontal li div {
+							  margin: 6px 0;
+							}
+							.tree.horizontal li:before {
+							  border-left: 1px solid #ddd;
+							  height: 100%;
+							  width: 0;
+							  top: 0;
+							  left: -12px;
+							}
+							.tree.horizontal li:first-child:before {
+							  height: 50%;
+							  top: 50%;
+							}
+							.tree.horizontal li:last-child:before {
+							  height: 50%;
+							  bottom: 50%;
+							  top: auto;
+							}
+							.tree.horizontal li:after, .tree.horizontal li ul:after {
+							  border-top: 1px solid #ddd;
+							  height: 0;
+							  width: 12px;
+							  top: 50%;
+							  left: -12px;
+							}
+							.tree.horizontal li:only-child:before {
+							  content: none;
+							}
+							.tree.horizontal li ul:after {
+							  left: 0;
+							}
+							.tree.horizontal > li:only-child {
+							  margin-left: 0;
+							}
+							.tree.horizontal > li:only-child:before, .tree.horizontal > li:only-child:after {
+							  content: none;
+							}
+							
+						</style>
+						<ul class="tree horizontal">
+							<li>
+								<div>Site Lab Veille Tech</div>	
+								<ul>
+									<li><div>Accueil</div></li>
+									<li><div>Articles</div>
+										<ul>
+											<li><div>Article 0 - Mon système de veille, mes abonnements, ma routine</div></li>
+											<li><div>Article 1 - Apprendre avec les LLM dans mon domaine</div></li>
+											<li><div>Article 2</div></li>
+											<li><div>Article 3</div></li>
+											<li><div>Article 4</div></li>
+										</ul>
+									</li>
+									<li><div>À propos (Ikigai, domaine, taxonomies, à propos de moi, comment j'ai fait ce site)</div></li>									
+								</ul>
+							</li>
+						</ul>
+					</section>
+					<section>
+						<h1>🚧</h1>
+						<h2>Exercice pratique nº5</h2>
+						<ul>
+							<li>
+								Choisir un <mark>SSG</mark>
+							</li>
+							<li>
+								Créer un repository sur github : <mark>labveilletech</mark>
+							</li>
+							<li>
+								Installer votre outil SSG, créer le site labveilletech <code>MonSSG new site labveilletech</code>
+							</li>
+							<li>
+								Bien choisir un thème et l'installer
+							</li>
+							<li>
+								Créer votre page <mark>A propos</mark>
+							</li>
+						</ul>
+					</section>
+				</section>
+
+				<section>
+					<section>
+						<h1>
+							Deploy 🚀
+						</h1>
+					</section>
+					<section>
+											<h2>Hosting GitHub</h2>
+											<p>
+												Documentation complète 
+												<a href="https://pages.github.com/">pages.github.com</a>
+											</p>							
+										</section>
+										<section>
+											<h4>https://github.com/<mark class="fragment">USERNAME</mark>/<mark class="fragment">REPOSITORY</mark></h4>
+											<h4>https://<mark class="fragment">USERNAME</mark>.github.io/<mark class="fragment">REPOSITORY</mark></h4>
+										</section>
+										<section data-background-image="src/veille_github_actions_1.png" data-background-size="contain">
+											<aside class="notes"></aside>
+										</section>
+										<section data-background-image="src/veille_github_actions_2.png" data-background-size="contain">
+											<aside class="notes"></aside>
+										</section>
+										<section data-background-image="src/veille_github_actions_3.png" data-background-size="contain">
+											<aside class="notes"></aside>
+										</section>
+										<section data-background-image="src/veille_github_actions_4.png" data-background-size="contain">
+											<aside class="notes"></aside>
+										</section>
+										<section>
+											<h3>Actions Hugo</h3>
+											<p>
+												<a href="https://github.com/peaceiris/actions-hugo">github.com/peaceiris/actions-hugo</a>	
+											</p>
+											<p>
+												<mark>
+													.github/workflows/gh-pages.yml
+												</mark>
+											</p>
+										</section>					
+										<section>
+											<pre><code>
+name: github pages
+
+on:
+  push:
+	branches:
+	  - main  # Set a branch to deploy
+
+...
+											</code></pre>
+										</section>
+									<section>
+										<pre><code>
+...
+
+jobs:
+  deploy:
+	runs-on: ubuntu-22.04
+	concurrency:
+	  group: ${{ github.workflow }}-${{ github.ref }}
+	steps:
+	  - uses: actions/checkout@v4
+		with:
+		  submodules: true  # Fetch Hugo themes (true OR recursive)
+		  fetch-depth: 0    # Fetch all history for .GitInfo and .Lastmod
+
+...
+										</code></pre>
+									</section>
+									<section>
+										<pre><code>
+...
+
+  - name: Setup Hugo
+	uses: peaceiris/actions-hugo@v3
+	with:
+	  hugo-version: '0.119.0'
+	  # extended: true
+
+  - name: Build
+	run: hugo --minify
+
+  - name: Deploy
+	uses: peaceiris/actions-gh-pages@v3
+	if: github.ref == 'refs/heads/main'
+	with:
+	  github_token: ${{ secrets.GITHUB_TOKEN }}
+	  publish_dir: ./public
+										</code></pre>
+					</section>		
+					<section>
+						<h3>
+							Socle technologique
+						</h3>
+						<ul>
+							<li>Hébergement web
+								<ul>
+									<li>OS</li>
+									<li>Webserver</li>
+								</ul>
+							</li>
+							<li>Génération du site HTML
+								<ul>
+									<li>OS</li>
+									<li>Hugo App</li>
+								</ul>
+							</li>							
+							<li>Stockage de la source de contenu
+								<ul>
+								<li>Git</li>
+							</ul>								
+							</li>
+						</ul>
+					</section>
+					<section>
+						<h3>
+							Github pages
+						</h3>
+						<p>git branch gh-pages</p>
+					</section>
+					<section>
+						<h2>GitHub Actions</h2>
+						<aside class="notes">
+							cet outil nous permet de résodure quoi ?
+						</aside>
+					</section>
+					<section>
+						<h2>Automatiser</h2>
+						<ol class="steps">
+							<li class="fragment fade-up">
+								<span class="step-icon">🙋</span>
+								<strong class="step-name">Une nouvelle version</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🧰</span>
+								<strong class="step-name">Installer les outils</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">📦</span>
+								<strong class="step-name">Récupérer le code</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🏗️</span>
+								<strong class="step-name">Générer le site</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">⚓️</span>
+								<strong class="step-name">Publier</strong>
+							</li>
+						</ol>
+					</section>
+				</section>
+
+				<!-- ## Enjeux : dette technique -->
+				<!-- Source : Bastien Jaillot, « La dette technique », Le train de 13h37, v1.3, 2015 -->
+				<!-- https://bastien.jaillot.fr/dette-technique-le-livre/ -->
+				<section>
+					<section>
+						<h2>
+							<span class="step-icon">💸</span><br/>
+							Enjeux
+						</h2>
+						<h3>La dette technique</h3>
+						<aside class="notes">
+							Vous venez de faire des choix : un SSG, un thème, un hébergeur, une pipeline.<br/>
+							Tous ces choix ont des conséquences dans le temps. C'est ça la dette technique.
+						</aside>
+					</section>
+					<section>
+						<blockquote>
+							Le développement logiciel c’est […] combien de couches vous pouvez empiler avant qu’elles ne s’effondrent sous leur propre poids.
+						</blockquote>
+						<p><small>— Steve Jobs, 1997</small></p>
+						<aside class="notes">
+							Citation d'ouverture du livre de Bastien Jaillot. Gérer la dette, c'est gérer l'augmentation de la complexité.
+						</aside>
+					</section>
+					<section>
+						<h2>Tout choix a des conséquences</h2>
+						<p class="fragment fade-up">
+							<mark>L’accumulation des risques</mark> pris lors des différentes phases techniques tout au long de la vie d’un projet.
+						</p>
+						<p class="fragment fade-up">Elle est <strong>inévitable</strong>.</p>
+						<aside class="notes">
+							Définition de Bastien Jaillot (p. 12).<br/>
+							On ne cherche pas à l'éviter mais à faire ses choix en connaissance de cause et avec honnêteté intellectuelle.
+						</aside>
+					</section>
+					<section>
+						<h2>Pourquoi « dette » ?</h2>
+						<ol class="steps">
+							<li class="fragment fade-up">
+								<span class="step-icon">🏦</span>
+								<strong class="step-name">Emprunter</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🚀</span>
+								<strong class="step-name">Avancer plus vite</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">📈</span>
+								<strong class="step-name">Payer des intérêts</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🧯</span>
+								<strong class="step-name">Ne plus pouvoir rembourser</strong>
+							</li>
+						</ol>
+						<aside class="notes">
+							Métaphore financière : une dette est d'abord un investissement, elle permet de faire des choses impossibles sans cet apport.<br/>
+							Mais on rembourse plus que ce qu'on a emprunté. Si on ne rembourse pas, on finit par n'emprunter que pour payer les intérêts.<br/>
+							Dans un projet : bugs et effets de bord deviennent la normalité, plus aucune évolution n'est possible.<br/>
+							L'enjeu : garder le coût de résolution inférieur à ce que la dette rapporte.
+						</aside>
+					</section>
+					<section>
+						<h2>Prix · Qualité · Délai</h2>
+						<p class="fragment fade-up">Le prix et le délai sont rarement négociables…</p>
+						<p class="fragment fade-up">… c’est donc la <mark>qualité</mark> qui trinque.</p>
+						<aside class="notes">
+							Toute contrainte (humaine, budgétaire, temporelle) pousse à faire des concessions sur un des axes.<br/>
+							Attention : la sur-qualité est aussi une dette ! Trop de qualité sur un projet simple le complexifie inutilement.
+						</aside>
+					</section>
+				</section>
+
+				<section>
+					<section>
+						<h2>4 types de dette</h2>
+						<ol class="steps">
+							<li class="fragment fade-up">
+								<span class="step-icon">🙈</span>
+								<strong class="step-name">Involontaire</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🤷</span>
+								<strong class="step-name">Négligence volontaire</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🤝</span>
+								<strong class="step-name">Assumée</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">⏳</span>
+								<strong class="step-name">Inévitable</strong>
+							</li>
+						</ol>
+						<aside class="notes">
+							Classification de Bastien Jaillot (p. 14-18), de la plus préjudiciable à la plus naturelle.
+						</aside>
+					</section>
+					<section>
+						<h3>🙈 Involontaire</h3>
+						<p>Manque de connaissances (technique ou métier) et mauvaise communication</p>
+						<aside class="notes">
+							La plus préjudiciable. Souvent des juniors mal encadrés, noyés sous les demandes, qui ne connaissent même pas le terme.<br/>
+							Le projet « tombe en marche » : tout le monde est satisfait… jusqu'à ce que plus personne ne le soit.
+						</aside>
+					</section>
+					<section>
+						<h3>🤷 Négligence volontaire</h3>
+						<p>On ne cherche pas à construire quelque chose de pérenne</p>
+						<p class="fragment fade-up"><small>Fonctionner « à la rustine » · tester la dernière <mark>tendance</mark> à tout va</small></p>
+						<aside class="notes">
+							Deux scénarios : désintérêt (seul indicateur = nombre de tickets fermés) ou envie de tester une techno pour soi, pas pour le projet.<br/>
+							Lien avec la veille : une tendance repérée n'est pas forcément bonne à mettre en production !
+						</aside>
+					</section>
+					<section>
+						<h3>🤝 Assumée</h3>
+						<p>« On n’a plus le temps, on fait vite quelque chose qui marche, <mark>on nettoiera après</mark> »</p>
+						<aside class="notes">
+							La plus courante. Choix fait en connaissance de cause, sous contrainte de délai.<br/>
+							Exemple du livre (permissions utilisateurs) : 4 points maintenant + 22 plus tard pour refactoriser, ou 21 maintenant, ou 4 puis 5, 6, 7… jusqu'à 50.<br/>
+							Le risque : ne jamais prendre le temps de nettoyer.
+						</aside>
+					</section>
+					<section>
+						<h3>⏳ Inévitable</h3>
+						<p>La sédimentation naturelle du code</p>
+						<p class="fragment fade-up"><small>Le meilleur choix à T ne l’est plus forcément à T+1, voire T+10</small></p>
+						<aside class="notes">
+							Même un projet parfaitement mené vieillit : les technologies évoluent, les gens partent.<br/>
+							Obsolescence naturelle : « si on devait tout refaire maintenant, on ferait comme ça ».<br/>
+							Lien avec le prochain cours : l'épreuve du temps.
+						</aside>
+					</section>
+				</section>
+
+				<section>
+					<section>
+						<h2>Les impacts</h2>
+						<ol class="steps">
+							<li class="fragment fade-up">
+								<span class="step-icon">⚙️</span>
+								<strong class="step-name">Techniques</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">😩</span>
+								<strong class="step-name">Humains</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🏢</span>
+								<strong class="step-name">Organisationnels</strong>
+							</li>
+						</ol>
+						<aside class="notes">
+							Techniques : maintenance difficile, bugs en cascade. La dette peut être exponentielle (on ajoute des serveurs au lieu de corriger la performance → infra plus complexe → plus de dette).<br/>
+							Humains : démotivation, départs, équipes support prises entre les utilisateurs et les devs.<br/>
+							Organisationnels : plus aucun planning tenu, on n'ose plus de nouveaux projets, le produit sort trop tard. Des sociétés déposent le bilan.
+						</aside>
+					</section>
+					<section>
+						<h2>Peu liée au code…</h2>
+						<p class="fragment fade-up">… plutôt à tout ce qui <mark>gravite autour</mark></p>
+						<p class="fragment fade-up"><small>Humain · Culture · Communication</small></p>
+						<aside class="notes">
+							Message principal du livre : les défaillances techniques viennent bien plus souvent d'erreurs de communication et de compréhension que de code mal écrit.<br/>
+							Vous ne serez pas tous développeurs·euses, mais vous serez dans ces projets : chef·fe de projet, designer, client·e… vous créez aussi de la dette.
+						</aside>
+					</section>
+				</section>
+
+				<section>
+					<section>
+						<h2>Prévenir</h2>
+						<ol class="steps">
+							<li class="fragment fade-up">
+								<span class="step-icon">🎯</span>
+								<strong class="step-name">Aller à l’essentiel</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">📏</span>
+								<strong class="step-name">Mesurer</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">👀</span>
+								<strong class="step-name">Revue de code</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🤖</span>
+								<strong class="step-name">Automatiser</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">📝</span>
+								<strong class="step-name">Documenter</strong>
+							</li>
+						</ol>
+						<aside class="notes">
+							Aller à l'essentiel : méthode des 5 pourquoi, ne pas anticiper par crainte (exemple de la modération jamais développée).<br/>
+							Mesurer : « Optimiser est peut-être prématuré, mais mesurer ne l'est pas ».<br/>
+							Revue de code / pair programming : ne pas être seul à connaître son code → se rendre facultatif.<br/>
+							Automatiser : rien de plus pénible que de faire trois fois la même chose → intégration continue (votre GitHub Action !).<br/>
+							Documenter : documenter l'installation révèle si elle est devenue trop complexe.
+						</aside>
+					</section>
+					<section>
+						<h3>La vitre brisée 🪟</h3>
+						<p>Une mauvaise pratique tolérée une fois devient la <mark>nouvelle norme</mark></p>
+						<aside class="notes">
+							Théorie de la vitre brisée (p. 48) : si on ne répare pas la première, toutes les autres seront cassées.<br/>
+							Remède : s'affranchir de la peur de l'échec, transparence, responsabilité partagée (revues de code).
+						</aside>
+					</section>
+					<section>
+						<blockquote>
+							Du code parfait qui ne remplit aucun objectif reste du mauvais code.
+						</blockquote>
+						<p><small>— Anthony Ferrara, « Beyond clean code »</small></p>
+						<aside class="notes">
+							Attention au zèle et à la sur-qualité. « Le mieux est l'ennemi du bien » (Voltaire).<br/>
+							Connaître les règles pour pouvoir choisir de les enfreindre — et documenter pourquoi.
+						</aside>
+					</section>
+				</section>
+
+				<section>
+					<section>
+						<h2>Résoudre</h2>
+						<p class="fragment fade-up">Auditer · Sauvegarder · Versionner · Tester</p>
+						<p class="fragment fade-up">Tout réécrire de zéro ? <mark>Non</mark> ❌</p>
+						<p class="fragment fade-up">Itérer, <strong>brique par brique</strong> 🧱</p>
+						<aside class="notes">
+							Quand il est trop tard : un regard extérieur, un audit, classer ce qui dérange le plus.<br/>
+							La ceinture et les bretelles : sauvegardes testées, cloisonner, versionner, ajouter des tests fonctionnels.<br/>
+							Réécrire de zéro est tentant mais c'est « la traversée du désert » : on finit par bâcler et on recrée de la dette.<br/>
+							Itérer : choisir une minuscule brique, comprendre son contrat, la tester, la recoder, refactoriser, recommencer.
+						</aside>
+					</section>
+				</section>
+
+				<section>
+					<section>
+						<h2>Et votre site ?</h2>
+						<pre><code data-trim class="yaml" data-line-numbers="4">
+- name: Setup Hugo
+  uses: peaceiris/actions-hugo@v3
+  with:
+    hugo-version: '0.119.0'
+						</code></pre>
+						<aside class="notes">
+							Dette inévitable très concrète : la version de Hugo est figée dans la pipeline. Dans 2 ans ? Le thème installé en submodule sera-t-il encore maintenu ?<br/>
+							Pourquoi un site statique : frugalité (peu de ressources, pas de serveur applicatif, pas de base de données) et longévité (du HTML lisible dans 20 ans).
+						</aside>
+					</section>
+					<section>
+						<h2>💬 À vous</h2>
+						<p>Quelle dette avez-vous contractée aujourd’hui en mettant votre site en place ?</p>
+						<p class="fragment fade-up"><small>SSG · thème · versions · hébergement · pipeline</small></p>
+						<aside class="notes">
+							Discussion en classe : faire nommer le type de dette (assumée, inévitable…).<br/>
+							À reprendre dans la page « À propos » : justifier le choix du SSG en termes de frugalité et de longévité (critère d'évaluation 10 %).
+						</aside>
+					</section>
+					<section>
+						<h4>Pour aller plus loin</h4>
+						<p>
+							<a href="https://bastien.jaillot.fr/dette-technique-le-livre/">Bastien Jaillot — <em>La dette technique</em></a><br/>
+							<small>Le train de 13h37, 2015</small>
+						</p>
+						<p>
+							<a href="https://martinfowler.com/bliki/TechnicalDebtQuadrant.html">Martin Fowler — Technical Debt Quadrant</a>
+						</p>
+					</section>
+				</section>
+
+
+				<!-- ## Pour le prochain cours -->
+				<section data-background-color="#b300f9">
+					<h2>Pour le prochain cours</h2>
+					<p>
+						✅ Site Hugo et pipeline de publication<br/>
+					</p>
+				</section>
+
+			</div>
+		</div>
+
+
+		<script src="dist/reveal.js"></script>
+		<script src="dist/plugin/notes.js"></script>
+		<script src="dist/plugin/markdown.js"></script>
+		<script src="dist/plugin/highlight.js"></script>
+		<script>
+			// More info about initialization & config:
+			// - https://revealjs.com/initialization/
+			// - https://revealjs.com/config/
+			Reveal.initialize({
+				hash: true,
+		
+				// Learn about plugins: https://revealjs.com/plugins/
+				plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
+			});
+		</script>
+
+	</body>
+</html>

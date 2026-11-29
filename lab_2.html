@@ -1,0 +1,1354 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+		<title>Lab 2/5 - Veille technologique - HEIG-VD - COMEM - Marc Friederich</title>
+		<meta name="description" content="Contenu du module Laboratoire Veille Technologique - donné par Marc Friederich dans le cadre de la formation COMEM à la HEIG-VD">
+		<link rel="stylesheet" href="dist/reset.css">
+		<link rel="stylesheet" href="dist/reveal.css">
+		<!-- <link rel="stylesheet" href="dist/theme/black.css" /> -->
+		<link rel="stylesheet" href="dist/theme/zufrieden.css" id="theme">
+		<!-- Theme used for syntax highlighting of code -->
+		<link rel="stylesheet" href="plugin/highlight/monokai.css" />
+	</head>
+	<body>
+		<svg xmlns="//www.w3.org/2000/svg" version="1.1" class="svg-filters" style="display:none;">
+		  <defs>
+			<filter id="marker-shape">
+			  <feTurbulence type="fractalNoise" baseFrequency="0 0.15" numOctaves="1" result="warp" />
+			  <feDisplacementMap xChannelSelector="R" yChannelSelector="G" scale="30" in="SourceGraphic" in2="warp" />
+			</filter>
+		  </defs>
+		</svg>
+		<div class="reveal">
+			<div class="slides">
+				<!-- # Lab 2/5 -->
+				<section>
+					<section>
+						<h1>Laboratoire<span style="font-size:0.6em;">🧪</span></h1>
+						<marquee scrollamount="20"><h3>Veille technologique — Veille technologique — Veille technologique</h3></marquee>
+						<h2>Lab 2/5</h2>
+						<p>M53 – HEIG-VD - COMEM — 7 décembre</p>
+						<p>⛄️ Marc Friederich</p>
+					</section>
+					<section>
+						<table style="font-size:0.5em;">
+							<tr>
+								<td width="30%"><h4>À rendre pour ce cours</h4></td>
+								<td>
+									✅ Ikigai réalisé et décrit<br/>
+									✅ Fiche de domaine complétée<br/>
+									✅ Trouver 2 signaux<br/>
+								</td>
+							</tr>
+							<tr>
+								<td><h4>Programme</h4></td>
+								<td>
+									Système d'écoute<br/>
+									Workflow de tri<br/>
+									Classement<br/>
+									Attention aux pièges « filter bubble » et « echo chamber »<br/>
+									Outils d'écoute<br/>
+								</td>
+							</tr>
+							<tr>
+								<td><h4>Objectifs</h4></td>
+								<td>
+									Comprendre le système d'écoute<br/>
+									Mettre en place un premier système<br/>
+									PR sur la présentation<br/>
+									Présentation orale<br/>
+								</td>
+							</tr>
+							<tr>
+								<td><h4>Definition of Done</h4></td>
+								<td>
+									✅ Description du système d'écoute<br/>
+									✅ Description du système pour trier les signaux<br/>
+									✅ Définition du classement (catégories, tags)<br/>
+									✅ Liste des canaux et émetteur·ices<br/>
+									✅ PR de slides<br/>
+								</td>
+							</tr>
+						</table>
+					</section>
+				</section>
+
+				<!-- @@@@@@@@@ -->
+				<!-- Cours 2/5 -->
+				<!-- @@@@@@@@@ -->
+				<section>
+					<section>
+						<h1>Welcome back</h1>
+					</section>
+					<section>
+						<h2>
+							Vous vous souvenez pourquoi on est là ?
+						</h2>
+						<aside class="notes">
+							Anyone?
+						</aside>
+					</section>
+					<section>
+						<h2>🧪 L'objectif du lab</h2>
+					<ul>
+						<li class="fragment fade-up">Importance de la veille</li>
+						<li class="fragment fade-up">Prendre du recule sur votre profession</li>
+						<li class="fragment fade-up">Mécanismes de la gestion des connaissances</li>
+						<li class="fragment fade-up">Trouver <strong>votre système</strong></li>
+					</ul>
+					<aside class="notes">
+						<ul>
+							<li>Vous faire prendre conscience de l'importance de la veille pour votre parcours professionnel</li>
+							<li>Recule sur la profession des médias, la transformation digitale et les technologies de l'information. Vous faire prendre conscience des effets du temps qui passe</li>
+							<li>Comprendre les mécanismes de la veille et de la gestion des connaissances personnelles</li>
+							<li>Vous aider à trouver votre système</li>
+						</ul>
+					</aside>
+					</section>
+					<section>
+					<h2>Comment</h2>
+						<ol class="steps">
+							<li class="fragment fade-up">
+								<span class="step-icon">🎲</span>
+								<strong class="step-name">6 étapes</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🚧</span>
+								<strong class="step-name">Travaux pratiques</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">📝</span>
+								<strong class="step-name">Examen flash</strong>
+							</li>							
+							<li class="fragment fade-up">
+								<span class="step-icon">🎙</span>
+								<strong class="step-name">Présentation</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">📦</span>
+								<strong class="step-name">Livrable web</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">💔</span>
+								<strong class="step-name">Travail solo</strong>
+							</li>
+						</ol>
+						<aside class="notes">
+							<p>Le laboratoire se calque sur les 6 étapes de la veille technologique. A chaque étape, vous réaliserez un bout du travail pratique correspondant à l'étape.</p>
+							<p>L'idée est d'alterner théorie/pratique</p>
+							<p>Livrable sous forme d'un BLOG que vous aller réaliser à l'aide de HUGO et héberger le tout sur Github</p>
+							<p>C'est un travail perso car je vous pousse à réfléchir sur ce qui vous motive dans votre métier</p>
+							<p>La présentation vous donne un peu de pression, de bien faire l'exercice. C'est un élément si essentiel dans votre formation et dans vos métiers plus tard.</p>
+						</aside>
+					</section>
+					<section>
+						<ol class="steps">
+							 <li class="fragment shrink">
+								 <span class="step-icon">🎯</span>
+								 <strong class="step-name">Le domaine</strong>
+							 </li>
+							 <li class="fragment grow">
+								 <span class="step-icon">📡</span>
+								 <strong class="step-name">Système d'écoute</strong>
+							 </li>
+							 <li class="">
+								 <span class="step-icon">🎚</span>
+								 <strong class="step-name">Workflow de tri</strong>
+							 </li>	
+							 <li class="">
+								 <span class="step-icon">🗃</span>
+								 <strong class="step-name">Classement</strong>
+							 </li>
+							 <li class="">
+								 <span class="step-icon">⏳</span>
+								 <strong class="step-name">L'épreuve du temps</strong>
+							 </li>
+							 <li class="">
+								 <span class="step-icon">💡</span>
+								 <strong class="step-name">Exploitation</strong>
+							 </li>
+						</ol>
+						<aside class="notes">
+							Le domaine est défini, passons maintenant au système d'écoute. La veille finalement c'est écouter, rester attentif. 
+						</aside>
+					</section>
+					<section>
+						<h2>🚧</h2>
+						<h2>Exercice pratique nº3</h2>
+						<p>Identifier pour votre domaine : les réseaux, les acteurs, les événements qui informent</p>
+						<p><mark>Perdez-vous un peu</mark> dans la toile 🕵️‍♀️</p>
+						<p style="font-size:0.6em;">Notez les URLs, les façons de s'abonner (newsletter, RSS, follow on twitter, youtube, instagram...)<br/>Rendu : Commencez le 1er article qui liste les émetteurs·trices et sources de votre veille (en expliquant pourquoi vous les avez choisis)</p>
+					</section>
+				</section>
+
+				<!-- ## 📡Système d'écoute -->
+				<!-- 
+					Où trouver l'information
+					Outils :) 
+					Lieux? Événements?
+					Événements officiels, standardisation du domaine?
+					-> Via les réseaux professionnels, et personnel
+					-> Définir une liste d'écoute
+					  -> fiche d'écoute : Magazines, comptes twitter, newsletter, linkedIn, Reddit, Instagram, etc...
+					  -> Réfléchir au concept d'URL :-P
+				-->				
+				<section>
+					<section>
+						<ol class="steps">
+							 <li class="fragment shrink">
+								 <span class="step-icon">🎯</span>
+								 <strong class="step-name">Le domaine</strong>
+							 </li>
+							 <li class="fragment grow">
+								 <span class="step-icon">📡</span>
+								 <strong class="step-name">Système d'écoute</strong>
+							 </li>
+							 <li class="">
+								 <span class="step-icon">🎚</span>
+								 <strong class="step-name">Workflow de tri</strong>
+							 </li>	
+							 <li class="">
+								 <span class="step-icon">🗃</span>
+								 <strong class="step-name">Classement</strong>
+							 </li>
+							 <li class="">
+								 <span class="step-icon">⏳</span>
+								 <strong class="step-name">L'épreuve du temps</strong>
+							 </li>
+							 <li class="">
+								 <span class="step-icon">💡</span>
+								 <strong class="step-name">Exploitation</strong>
+							 </li>
+						</ol>
+						<aside class="notes">
+							Le domaine est défini, passons maintenant au système d'écoute. La veille finalement c'est écouter, rester attentif. 
+						</aside>
+					</section>
+					<section>
+						<h2>	
+							<span class="step-icon">📡</span><br/>
+							Système d'écoute
+						</h2>
+						<aside class="notes">
+							Comment, où et vers qui obtenir l'information (un signal). 
+						</aside>
+					</section>
+					<section>
+						<h2>Online/Offline</h2>
+						<aside class="notes">
+							<p>2 canaux distincts même si .. aujourd'hui même les conférences sont finalement en ligne :-)</p>
+						</aside>
+					</section>
+					<section>
+						<h2>Canaux 🔮</h2>
+						<ul>
+							<li class="fragment">
+								Réseaux sociaux
+							</li>
+							<li class="fragment">
+								Blogs / magazines / News
+							</li>
+							<li class="fragment">
+								Vidéos
+							</li>
+							<li class="fragment">
+								Podcasts
+							</li>
+							<li class="fragment">
+								Newsletters
+							</li>		
+							<li class="fragment">
+								Événements (meetup, conférence)
+							</li>
+							<li class="fragment">
+								Agrégateurs (alertes)
+							</li>
+							<li class="fragment">
+								Recherche/prompt
+							</li>
+						</ul>
+						<aside class="notes">
+							<p>Les canaux sont distinct selon le type de domaine que l'on écoute</p>
+							<p>Pour chaque industrie, on distingue des canaux plus ou moins fournis</p>
+						</aside>
+					</section>
+					<section>
+						<h2>Émetteurs 📣</h2>
+						<ul>
+							<li class="fragment">
+								Personnalité du domaine
+							</li>
+							<li class="fragment">
+								Influenceurs·euses
+							</li>
+							<li class="fragment">
+								Organisations professionnelles
+							</li>
+							<li class="fragment">
+								Organismes de standardisation
+							</li>
+							<li class="fragment">
+								Entreprises leader dans le domaine
+							</li>			
+						</ul>
+						<aside class="notes">
+							Personnes ou organisations
+						</aside>
+					</section>
+					<section>
+						<h2>Astuces 🎮</h2>
+						<aside class="notes">
+							Il n'y a pas vraiment de méthode, je pense plus à des trucs et astuces pour trouver les bons canaux et les bons émetteurs.
+						</aside>
+					</section>
+					<section data-background-image="src/Elon-Musk-Buy-Twitter-Friday.jpg" data-background-size="cover">
+						<aside class="notes">
+							Qui utilise X ? <br/>
+							Il est devenu pour moi un lieu très prolifique de veille !<br/>
+							Aujourd'hui, je suis sur Mastodon, j'ai suivi mes émetteur.
+							Pourquoi ?
+						</aside>
+					</section>
+					<section data-background-image="src/veille_speakers_twitter_quite.png" data-background-size="contain">
+						<aside class="notes">
+							<p>Ces derniers jours tout le monde quitte le navire et attend de voir où la veille va arriver</p>
+						</aside>	
+					</section>
+					<section data-background-image="src/pcctash.jpg" data-background-size="cover">
+						<aside class="notes">
+							<p>Internet c'est ça ....</p>
+						</aside>	
+					</section>
+					<section data-background-image="src/internet_museum.jpg" data-background-size="cover">
+						<aside class="notes">
+							<h2>Internet a la mémoire courte</h2>
+							<p>On va le voir c'est important de dissocier les émetteurs des moyens de diffusion</p>
+							<p>Vous voulez suivre des personnes/entités même quand ils/elles auront quitté twitter  </p>
+						</aside>	
+					</section>
+					<section>
+						<h4>Conférences → speakers</h4>
+						<div class="r-stack">
+							<img src="src/veille_speakers0.png" class="fragment fade-up">
+							<img src="src/veille_speakers1.png" class="fragment fade-up">
+							<img src="src/veille_speakers2.png" class="fragment fade-up">
+							<img src="src/veille_speakers_twitter_rabit_hole0.png" class="fragment fade-up">
+							<img src="src/veille_speakers_twitter_rabit_hole1.png" class="fragment fade-up">
+							<img src="src/veille_speakers_twitter_rabit_hole2.png" class="fragment fade-up">
+							<img src="src/veille_speakers_twitter_rabit_hole3.png" class="fragment fade-up">
+							<img src="src/veille_speakers_twitter_rabit_hole4.png" class="fragment fade-up">
+						</div>
+						<aside class="notes">
+							<p>Qui utilise Twitter/X ?</p>
+							<p>Dans mon domaine de prédilection, c'est un canal très utilisé</p>
+							
+							<p>Besoin d'une introduction à twitter ? Followers, mécanisme, les listes etc ... ?</p>
+						</aside>
+					</section>
+					<section>
+						<div class="r-stack">
+							<img src="src/veille_speakers_twitter_rabit_hole6.png" class="fragment fade-up">
+							<img src="src/veille_speakers_twitter_rabit_hole7.png" class="fragment fade-up">
+							<img src="src/veille_speakers_twitter_rabit_hole8.png" class="fragment fade-up">
+						</div>
+						<aside class="notes">
+							<p>Dénicher les listes d'émetteurs</p>
+						</aside>
+					</section>
+					<section>
+						<div class="r-stack">
+							<img src="src/veille_speakers1.png">
+							<img src="src/veille_notist_6.png" class="fragment fade-up">
+							<img src="src/veille_notist_5.png" class="fragment fade-up">
+							<img src="src/veille_notist_4.png" class="fragment fade-up">
+							<img src="src/veille_notist_3.png" class="fragment fade-up">
+							<img src="src/veille_notist_2.png" class="fragment fade-up">
+							<img src="src/veille_notist_1.png" class="fragment fade-up">
+							<img src="src/veille_notist_0.png" class="fragment fade-up">
+						</div>						
+						<aside class="notes">
+							<p>Rachel Andrew</p>
+							<p>lire la bio, membre du CSS Working Group (ceux qui décide/discuter ce qui sera implémenter dans les prochaines version de CSS)</p>
+							<p>A créer ce site Noti.st qui permet aux speakers de tenir à jour leur profil de speaker (avec slides, videos etc.)</p>
+							<p style="color:red;">@push Répertoire de slides partagé par leurs speakers, classés par thème, conférences, etc. https://noti.st/</p>  
+						</aside>
+					</section>		
+					<section>
+						<img src="src/devto_ressources.png" alt="">
+						<aside class="notes">
+							Des plate-forme d'échange et d'informations comme dev.to permettent en plus de la communauté de trouver des informations sur le domaine 
+						</aside>
+					</section>
+					<section>
+						<div class="r-stack">
+							<img src="src/veille_2023_frontendconf_vasilis_1.png">
+							<img src="src/veille_2023_frontendconf_vasilis_2.png" class="fragment fade-up">
+							<img src="src/veille_2023_frontendconf_vasilis_3.png" class="fragment fade-up">
+							<img src="src/veille_2023_frontendconf_vasilis_4.png" class="fragment fade-up">
+							<img src="src/veille_2023_frontendconf_vasilis_5.png" class="fragment fade-up">
+							<img src="src/veille_2023_frontendconf_vasilis_6.png" class="fragment fade-up">
+						</div>						
+						<aside class="notes">
+							<p>Vasilis</p>
+							<p>lire la bio, site avec peu d'infos sur ce qu'il publie</p>
+							<p>Ensuite, twitter mort, -> Mastodon, publie beaucoup en hollandais</p>
+						</aside>
+					</section>						
+					<!-- <section>
+						<h2>🚧</h2>
+						<h2>Exercice pratique nº3</h2>
+						<p class="fragment fade-up">90 min, solo</p>
+						<p>Identifier pour votre domaine : les réseaux, les acteurs, les événements qui informent</p>
+						<p><mark>Perdez-vous un peu</mark> dans la toile 🕵️‍♀️</p>
+						<p style="font-size:0.6em;">Notez les URLs, les façons de s'abonner (newsletter, RSS, follow on twitter, youtube, instagram...)<br/>Rendu : Commencez le 1er article qui liste les émetteurs·trices et sources de votre veille (en expliquant pourquoi vous les avez choisis)</p>
+					</section> -->
+											
+					<section data-background="src/mindmap_css_search.png" data-background-size="contain" data-background-color="#ddd">
+						<aside class="notes">
+							<h3>Exemple</h3>
+							https://github.com/zudochkin/awesome-newsletters
+							https://dev.to/remotesynth/the-best-newsletters-to-subscribe-to-for-a-frontend-developer-1ni1
+							<p>
+								RSS, newsletter, Twitter, Google Alerts, pinterest account
+							</p>
+						</aside>
+					</section>
+					<section data-background="src/veille_pinterest.png" data-background-size="contain">
+						<aside class="notes">
+							Exemple de veille visuelle, sur la représentation des styleguides
+						</aside>
+					</section>
+					<section data-background-image="src/Elon-Musk-Buy-Twitter-Friday.jpg" data-background-size="cover">
+						<aside class="notes">
+							Twitter super outil !
+							Mais le danger c'est pas seulement Elon !
+						</aside>
+					</section>					
+					<section data-background-image="src/bubble_twitter_suggestions.png" data-background-size="contain">
+						<aside class="notes">
+							Twitter super outil !
+							Le danger, c'est les suggestions "intelligentes"
+						</aside>
+					</section>
+					<section>
+						<h2>La bulle ⚗️ et l'écho 🙉</h2>
+						<p class="fragment fade-up">
+							<strong>Filter bubble :</strong> Algorithmes de sélection des informations/signaux (médias sociaux, Agrégateurs, Recherche)
+						</p>
+						<p class="fragment fade-up">
+							<strong>Echo chamber :</strong> Distorsion de la réalité due à une surexposition à un seul point de vue
+						</p>
+						<aside class="notes">
+							<p>
+								Le concept selon lequel, en utilisant les réseaux sociaux pour s'informer, les algorithmes nous propose des nouveaux contenus ou personnes à suivre qui résonne avec le cercle actuel, la bulle. Et ainsi on se retrouve dans une "chambre à écho" convaincu d'être dans la bonne réalité
+							</p>
+							<p>
+								Filter bubbling -> nous met dans une echo chamber (mais on a d'autre façon d'atterrir dans une "echo-chamber" :-) en regardant qu'une seule chaine de TV, ou en ne lisant qu'un journal)
+							</p>
+							<small>	
+							<p>
+								<a href="https://reutersinstitute.politics.ox.ac.uk/risj-review/truth-behind-filter-bubbles-bursting-some-myths">
+								https://reutersinstitute.politics.ox.ac.uk/risj-review/truth-behind-filter-bubbles-bursting-some-myths
+								</a>
+							</p>
+							<p>
+								<a href="https://www.nbcnews.com/better/lifestyle/problem-social-media-reinforcement-bubbles-what-you-can-do-about-ncna1063896#anchor-Socialmediaalgorithmsfilteroutreality">
+									https://www.nbcnews.com/better/lifestyle/problem-social-media-reinforcement-bubbles-what-you-can-do-about-ncna1063896#anchor-Socialmediaalgorithmsfilteroutreality
+								</a>	
+							</p>
+							<p>
+								<a href="https://medium.com/@10797952/the-causes-and-effects-of-filter-bubbles-and-how-to-break-free-df6c5cbf919f">
+									https://medium.com/@10797952/the-causes-and-effects-of-filter-bubbles-and-how-to-break-free-df6c5cbf919f
+								</a>	
+							</p>
+							<p>
+								<a href="https://irlpodcast.org/season2/episode6/">
+									https://irlpodcast.org/season2/episode6/
+								</a>	
+							</p>
+							</small>
+							<p style="color:red;">@push - Podcast IRL de Mozilla sur le thème des filtered bubble https://irlpodcast.org/season2/episode6/</p>
+						</aside>
+					</section>								
+					<section data-background="src/matric_gif.gif" data-background-color="#000000" data-background-opacity="0.5">
+							<ol>
+								<li class="fragment fade-up">Prise de conscience</li>
+								<li class="fragment fade-up">Se méfier des recommandations</li>
+								<li class="fragment fade-up">Diversifier les canaux</li>
+								<li class="fragment fade-up">IRL check</li>
+							</ol>
+						<aside class="notes">
+							<p>Comment percer la bulle et sortir de cette chambre</p>
+							<p>Sincèrement : "Never ending quest"</p>
+						</aside>
+					</section>
+					<section data-background="src/veille_lists_5.png" data-background-size="contain">
+						<aside class="notes">
+							<p>
+								Sortir des réseaux, revenir aux annuaires et listes collaboratives comme par exemple : List of awesome lists (contribution model)
+							</p>
+							<p>
+								<a href="https://github.com/sindresorhus/awesome">https://github.com/sindresorhus/awesome</a>
+							</p>
+							<p style="color:red;">@push awesome listes sur Github https://github.com/sindresorhus/awesome</p>
+						</aside>
+					</section>
+					<section data-background="src/veille_lists_6.png" data-background-size="contain">
+						<aside class="notes">
+							<p>
+								Exemple of Awesome sub lists (contribution model)
+							</p>
+						</aside>
+					</section>
+					<section data-background="src/veille_lists_7.png" data-background-size="contain">
+						<aside class="notes">
+							<p>
+								Progressive enhancement ressources
+							</p>
+						</aside>
+					</section>
+					<section>
+						<h2>🛠 outils</h2>
+						<aside class="notes">
+							Outils pour l'écoute, système de monitoring et de lecture.
+						</aside>
+					</section>
+					<section>
+						<h3>Classification suivant la source</h3>
+						<ul>
+							<li class="fragment fade-up">Média (images, vidéo, textes, sons)</li>
+							<li class="fragment fade-up">Taille (long format, brèves)</li>
+							<li class="fragment fade-up">Périodicité (real time, weekly digest)</li>
+							<li class="fragment fade-up">Technologies (Web, Apps, Mails)</li>
+						</ul>
+						<aside class="notes">
+							<p>
+								Classification des outils d'écoute par type d'informations/signaux
+							</p>
+							<p>Va influencer le type d'outil pour l'écoute</p>
+							<p>Comme d'habitude, je vous conseille de mixer un peu tout :-)</p>
+							<p>Quelques exemples</p>
+						</aside>
+					</section>
+					<section data-background="src/veille_tools_0.png" data-background-size="contain">
+						<aside class="notes">
+							Les outils comme Google Alertes, vous permet de s'abonner à un sujet précis et recevoir un e-mail lorsqu'il y a de nouveau résultats indexés.
+							<a href="https://www.google.com/alerts">
+								https://www.google.com/alerts
+							</a>
+						</aside>
+					</section>
+					<section data-background="src/veille_tools_1.png" data-background-size="contain">
+						<aside class="notes">
+							<p>Agrégateur d'actualité :</p>
+
+							<p>
+										With Inoreader, content comes to you, the minute it's available. Subscribe to RSS Feeds, Blogs, Podcasts, Twitter searches, Facebook pages, even Email Newsletters!
+							</p>
+								Logiciel payant : <a href="https://www.inoreader.com/">https://www.inoreader.com/</a>
+						</aside>
+					</section>
+					<section data-background="src/veille_tools_3.png" data-background-size="contain">
+						<aside class="notes">
+							<p>
+								Feedly qui permet de s'abonner à des flux RSS mais aussi au réseaux sociaux Twitter, Reddit, Google News ...
+							</p>
+							<p>
+								Aussi en version pro <a href="https://feedly.com/i/pro/welcome">https://feedly.com/i/pro/welcome</a>
+							</p>
+						</aside>
+					</section>
+					<section data-background="src/veille_tools_2.png" data-background-size="contain">
+						<aside class="notes">
+							<p>
+								Outil également disponible en version PRO - Outil de filtre/tri intéressant
+							</p>
+						</aside>
+					</section>
+					<section data-background="src/yakread.png" data-background-size="contain">
+							<aside class="notes">
+								Outil permettant de s'abonner par e-mail à nos propres flux - 5 partages de liens (histoire d'arriver à rattraper le fil)
+								<p style="color:red;">@push 5 liens par mails par jour provenant des sources enregistrées par vous : https://yakread.com/</p>
+							</aside>
+					</section>
+					<section data-background="src/veille_tools_4.png" data-background-size="contain">
+						<aside class="notes">
+							<p>
+								Outil de digest quotidien envoyé par e-mail
+							</p>
+							<p>
+								<a href="https://mailbrew.com/">https://mailbrew.com/</a>
+							</p>
+						</aside>
+					</section>
+					<section data-background="src/mailbrew_presentation.gif" data-background-size="contain" data-background-color="#ffffff">
+						<aside class="notes">
+							Fonctionnement de mailbrew qui crée un digest quotidien de plusieurs sources
+						</aside>
+					</section>
+					<section>
+						<h3>
+							Choix des outils 🛠
+						</h3>
+						<ul>
+							<li class="fragment fade-up">
+								Multi-canaux
+							</li>
+							<li class="fragment fade-up">
+								Article vs Digest
+							</li>
+							<li class="fragment fade-up">
+								Facilité d'exportation du système
+							</li>
+							<li class="fragment fade-up">
+								Ouverture
+							</li>
+						</ul>
+						<aside class="notes">
+							<p>Privilégier un maximum de canaux, et donc outil permettant cette multitude.</p> 
+							<p>Pour des sujets/domaines avec un grand bassin d'expert/utilisateurs, les digests sont de bon outil </p>
+							<p>Les possibilité d'exportation des listes d'écoute</p>
+							<p>Possibilité de connecter l'outil d'écoute avec l'outil d'archivage est clé</p>
+						</aside>
+					</section>
+					<section>
+						<h2>Recap 📡</h2>
+						<ul>
+							<li class="fragment fade-up">Étape clé de la veille</li>
+							<li class="fragment fade-up">Attention à la bulle</li>
+							<li class="fragment fade-up">Ouverture des outils</li>
+							<li class="fragment fade-up">Maintenance des listes et outils</li>
+						</ul>
+						<aside class="notes">
+							<p>Le système d'écoute une des étapes clés, mais très compliqué de la veille.</p>
+							<p>Filter bubble !</p>
+							<p>Beaucoup d'outil sont payants, mais il existe des systèmes ouverts, libre et standard (RSS/EMAIL/WEB)</p>
+							<p>la maintenance de ces listes est primordiale, ajouter de nouvelle source et supprimer celles qui génère trop de bruit, discipline importante</p>
+						</aside>
+					</section>
+
+				</section>
+
+				<!-- ## 🎚Workflow de tri -->
+				<!--
+					On cherche à savoir quoi en fait?!
+					Que faire d'un bon article
+					Quel système de tri, combien de niveau, mettre de coté, lire, puis définir la pertinence. Entonnoir à pertinence.
+				-->								
+				<section>
+					<section>
+						<ol class="steps">
+							 <li class="fragment shrink">
+								 <span class="step-icon">🎯</span>
+								 <strong class="step-name">Le domaine</strong>
+							 </li>
+							 <li class="fragment shrink">
+								 <span class="step-icon">📡</span>
+								 <strong class="step-name">Système d'écoute</strong>
+							 </li>
+							 <li class="fragment grow">
+								 <span class="step-icon">🎚</span>
+								 <strong class="step-name">Workflow de tri</strong>
+							 </li>	
+							 <li class="">
+								 <span class="step-icon">🗃</span>
+								 <strong class="step-name">Classement</strong>
+							 </li>
+							 <li class="">
+								 <span class="step-icon">⏳</span>
+								 <strong class="step-name">L'épreuve du temps</strong>
+							 </li>
+							 <li class="">
+								 <span class="step-icon">💡</span>
+								 <strong class="step-name">Exploitation</strong>
+							 </li>
+						</ol>
+						<aside class="notes">
+							Le domaine défini, les oreilles grandes ouvertes, maintenant il faut faire du tri et définir quelle stratégie on met en place pour effectuer une sélection
+						</aside>
+					</section>
+					<section>
+						<h2>	
+							<span class="step-icon">🎚</span><br/>
+							Workflow de tri
+						</h2>
+						<aside class="notes">
+							<p>On cherche à savoir quoi en fait?!</p>
+							<p>Que faire d'un bon article</p>
+							<p>Quel système de tri, combien de niveau, mettre de coté, lire, puis définir la pertinence. Notion d'entonnoir à pertinence.</p>
+						</aside>
+					</section>
+					<section>
+						<h2>Pourquoi 🎯 <br/>et quand ⏳ ?</h2>
+						<p class="fragment fade-up">Utilité et temporalité du signal</p>
+						<aside class="notes">
+							<p>À quoi vont me servir les informations ?</p>
+							<p>Quand vont-elles m'être utile ?</p>
+							<ul>
+								<li>
+									Implémentation directe, je l'utilise directement
+								</li>
+								<li>
+									Implémentation future, je garde cette information de coté pour plus tard
+								</li>
+							</ul>
+						</aside>
+					</section>
+					<section data-background="src/veille_today_twitter_0.png" data-background-size="contain">
+						<aside class="notes">
+							Dans les signaux utiles, il y a aussi des trucs moins utile ...
+						</aside>
+					</section>
+					<section data-background="src/veille_update_infos_2.png" data-background-size="contain">
+						<aside class="notes">
+							Dans les signaux utiles, il y a aussi des trucs moins utile ...
+						</aside>
+					</section>
+					<section data-background="src/veille_update_infos_3.png" data-background-size="contain">
+						<aside class="notes">
+							Dans les signaux utiles, il y a aussi des trucs moins utile ...
+						</aside>
+					</section>
+					<section data-background="src/veille_update_infos_4.png" data-background-size="contain">
+						<aside class="notes">
+							Dans les signaux utiles, il y a aussi des trucs moins utile ...
+						</aside>
+					</section>
+					<!-- <section data-background="src/veille_today_twitter_1.png" data-background-size="contain">
+						<aside class="notes">
+							ChatGPT vous avez testé ?
+						</aside>
+					</section>
+					<section data-background="src/veille_today_gpt3_0.png" data-background-size="contain">
+						<aside class="notes">
+							J'ai testé pour vous
+						</aside>
+					</section>
+					<section data-background="src/veille_today_gpt3_1.png" data-background-size="contain">
+						<aside class="notes">
+							Ça fonctionne aussi en français
+						</aside>
+					</section>
+					<section data-background="src/veille_today_gpt3_2.png" data-background-size="contain">
+						<aside class="notes">
+							Je lui ai demandé comment faire mon cours
+						</aside>
+					</section>
+					<section data-background="src/veille_today_gpt3_3.png" data-background-size="contain">
+						<aside class="notes">
+							Et même questionné mon utilité
+						</aside>
+					</section>
+					<section data-background="src/veille_today_corbeau.jpg" data-background-size="cover">
+						<aside class="notes">
+							Quel petit malin
+						</aside>
+					</section> -->
+					<!-- <section data-background="src/zufrieden_a_super_cool_teacher_teaching_technological_watch_a8e5d7d1-e6f9-46a1-832e-b518699feddf.PNG" data-background-size="contain">
+						<aside class="notes">
+							Et midjourney, comment il me dessine un super prof de technological watch<br/>
+							le soucis c'est le prompt ... du coup.
+						</aside>
+					</section> -->
+					<!-- <section data-background="src/veille_today_gpt3_x.png" data-background-size="contain">
+						<aside class="notes">
+							Dans la newsletter sentier, j'ai aussi lu ça :-) et je trouve très intéressant de bien être sûr de la définition d'intelligence<br/>
+							the thing doesn’t understand anything
+						</aside>
+					</section>
+					<section data-background="src/veille_today_huggingface.png" data-background-size="contain">
+						<aside class="notes">
+							Vous avez la possibilité de comprendre et expérimenter le machine learning et l'IA avec Hugging face. petite démo
+						</aside>
+					</section>					 -->
+					<section data-background="src/veille_today_twitter_2.png" data-background-size="contain">
+						<aside class="notes">
+							Dans les autres sujets (ceux qui m'intéresse pour ma veille sur le CSS)<br/>
+							Un super article "inside a frontend developer"<br/>
+							Un site qui référence des outils
+						</aside>
+					</section>
+					
+					<section data-background="src/veille_2023_masto_reeder_1.png" data-background-size="contain">
+						<aside class="notes">
+							Retour sur l'histoire avec les slides d'IBM<br> et des livres à lire
+						</aside>
+					</section>
+					<section data-background="src/veille_2023_masto_reeder_2.png" data-background-size="contain">
+						<aside class="notes">
+							Via RSS, suivre des blog. La possibilité d'obtenir des opinoions plus personnelles
+						</aside>
+					</section>
+					<section data-background="src/veille_2023_masto_reeder_3.png" data-background-size="contain">
+						<aside class="notes">
+							Via Mastodon, suivre la RTS et voir comment les médias tradi expliquent les nouvelles technologie<br/>
+							Est-ce que quelqu'un connait ce logo ? ICQ
+						</aside>
+					</section>
+					<section data-background="src/veille_2023_masto_reeder_4.png" data-background-size="contain">
+						<aside class="notes">
+							Redécouverte des web components ..<br/>
+							Et rappel de l'histoire du code 418, je ne suis pas une teaypot
+						</aside>
+					</section>
+					<section data-background="src/veille_2023_masto_reeder_5.png" data-background-size="contain">
+						<aside class="notes">
+							Une bonne définition du design
+						</aside>
+					</section>
+					<section data-background="src/veille_today_twitter_3.png" data-background-size="contain">
+						<aside class="notes">
+							Un post qui fait référence à une problématique d'architecture de l'information super passionnante (que l'on a essayé de résoudre pour la confédération, l'epfl et là avec les CFF, on a une autre implémentation)
+							<br/>
+							Une vidéo avec réaction sur "the state of CSS 2022"
+						</aside>
+					</section>
+					<section data-background="src/veille_masto_01.png" data-background-size="contain">
+						<aside class="notes">
+							
+						</aside>
+					</section>					
+					<section data-background="src/veille_masto_02.png" data-background-size="contain">
+						<aside class="notes">
+							
+						</aside>
+					</section>
+					<section data-background="src/veille_twitter_css.png" data-background-size="contain">
+						<aside class="notes">
+							<p>Exemple de tri dans mon flux twitter, en utilisant la fonction like de twitter pour mettre de coté des tweet pertinent pour moi.</p>
+							<p>Un livre à éventuellement commander (en tout cas lire le résumé)</p>
+							<p>Support d'un nouveau selecteur complexe dans Chromium, implémentation future, à garder en tête</p>
+						</aside>
+					</section>
+					<section data-background="src/veille_twitter_lobe.png" data-background-size="contain">
+						<aside class="notes">
+							<p>Identifier dans le bruit (entre Marco Zehe et Thomas Fuchs) un re-tweet de Mike Matas sur le projet Lobe.ai récemment acheté par Microsoft</p>
+						</aside>
+					</section>
+					<section>
+						<h1>⭐️</h1>
+						<aside class="notes">
+							<p>
+								Comment faire le tri, qualifier les informations à garder, à lire, à visionner.
+							</p>
+							<p>Faite confiance à votre instinct, et ça viendra avec la pratique</p>
+						</aside>
+					</section>
+					<section data-background="src/feedly_leo_ai_sort.gif" data-background-size="contain" data-background-color="#ffffff">
+						<aside class="notes">
+							On peut aussi faire confiance à l'algorithme pour faire du tri dans tout ce bruit. Mais il faut aussi, l'entrainer.
+						</aside>
+					</section>
+					
+					<section>
+						<h1>🎛</h1>
+						<h2>Processus</h2>
+						<ol>
+							<li class="fragment fade-up">Premier tri -> Outil de lecture</li>
+							<li class="fragment fade-up">Lecture -> Sélection (long terme, références)</li>
+							<li class="fragment fade-up">Classé pour toujours</li>
+						</ol>
+						<aside class="notes">
+							<h2>Processus dès la sélection</h2>
+							<p>Nombre d'étape de votre processus de sélection</p>	
+							<p>Exemple de mon système personnel, comme pour tous les exemples : chacun doit trouver et affiner son système</p>
+							<ol>
+								<li>Premier tri - via twitter, newsletter, RSS</li>
+								<li>Mise en favoris déclanche l'ajout de l'URL dans Pocket</li>
+								<li>Pocket télécharge en local les 100 derniers liens, je peux ainsi les consulter offline</li>
+								<li>Dans pocket, mise en favoris des meilleurs article + ceux dont j'aurai besoin plus tard</li>
+								<li>Classement sous forme de fichier text/markdown/html sur mon disque dur</li>
+							</ol>	
+						</aside>
+					</section>
+					<section data-background="src/veille_ifttt_1.png" data-background-size="contain">
+						<aside class="notes">
+							IFTTT - Feedly to Pocket
+						</aside>
+					</section>
+					<section data-background="src/veille_ifttt_2.png" data-background-size="contain">
+						<aside class="notes">
+							IFTTT - twitter to Pocket
+						</aside>
+					</section>
+					<section data-background="src/veille_ifttt_3.png" data-background-size="contain">
+						<aside class="notes">
+							IFTTT - Newsletter to Pocket
+						</aside>
+					</section>
+					<section data-background="src/veille_pocket_1.png" data-background-size="contain">
+						<aside class="notes">
+							Pocket, waiting to be read view
+						</aside>
+					</section>
+					<section data-background="src/veille_iftt_notion.png" data-background-size="contain">
+						<aside class="notes">
+							Pocket favorites view
+						</aside>
+					</section>
+					<section data-background="src/veille_pocket_2.png" data-background-size="contain">
+						<aside class="notes">
+							Pocket favorites view
+						</aside>
+					</section>
+					<section data-background="src/veille_pocket_3.png" data-background-size="contain">
+						<aside class="notes">
+							Pocket favorites more view
+						</aside>
+					</section>
+					<section data-background="src/veille_today_cubox_0.png" data-background-size="contain">
+						<aside class="notes">
+							Depuis 3 ans je suis passé à CUBOX
+						</aside>
+					</section>
+					<section data-background="src/veille_today_cubox_1.png" data-background-size="contain">
+						<aside class="notes">
+							une des feature importante pour moi, la sauvegarde du contenu même si le site meurt
+						</aside>
+					</section>
+					<section data-background="src/veille_2023_cubox_1.png" data-background-size="contain">
+						<aside class="notes">
+						 l'organisation par tag
+						</aside>
+					</section>
+					<section data-background="src/veille_2023_cubox_2.png" data-background-size="contain">
+						<aside class="notes">
+							Voir la version web et la version texte - article super intéressant sur l'AI
+						</aside>
+					</section>
+					<!-- <section data-background="src/veille_2023_cubox_ai_smile.png" data-background-size="contain">
+						<aside class="notes">
+							Un autre sur les sourire
+						</aside>
+					</section>
+					<section data-background="src/veille_2023_cubox_ai_smile_1.png" data-background-size="contain">
+						<aside class="notes">
+							Un autre sur les sourire
+						</aside>
+					</section> -->
+					<section data-background="src/veille_2023_cubox.png" data-background-size="contain">
+						<aside class="notes">
+							Maintenance race
+						</aside>
+					</section>	
+					<section data-background="src/veille_mymind_01.png" data-background-size="contain">
+						<aside class="notes">
+							Ny Mind
+						</aside>
+					</section>	
+					<section data-background="src/veille_mymind_02.png" data-background-size="contain">
+						<aside class="notes">
+							Ny Mind
+						</aside>
+					</section>						
+					<section data-background="src/veille_obsidian.png" data-background-size="contain">
+						<aside class="notes">
+							Ny Mind
+						</aside>
+					</section>						
+					<section data-background="src/veille_update_infos_0.png" data-background-size="contain">
+						<aside class="notes">
+							Outil de lecture
+						</aside>
+					</section>										
+					<section data-background="src/veille_update_infos_1.png" data-background-size="contain">
+						<aside class="notes">
+							Outil de lecture
+						</aside>
+					</section>										
+					<section data-background="src/hal_knowledge.png" data-background-size="300px" data-background-color="#282727">
+						<aside class="notes">
+							Exemple de structure de dossier - car vous n'aurez pas que des "ressources web" à ajouter à votre base de connaissance
+						</aside>
+					</section>
+					<section data-background="src/veille_km_1.png" data-background-size="contain">
+						<aside class="notes">
+							Livre en PDF
+						</aside>
+					</section>
+					<section data-background="src/veille_km_2.png" data-background-size="contain">
+						<aside class="notes">
+							Email en PDF
+						</aside>
+					</section>
+					<section data-background="src/veille_km_3.png" data-background-size="contain">
+						<aside class="notes">
+							Photo prise à une conférence
+						</aside>
+					</section>
+					<section data-background="src/veille_exemple_fichier_backup.jpeg" data-background-size="contain">
+						<aside class="notes">
+							Collection de photo pour convacinre et expliquer des concepts
+						</aside>
+					</section>
+					<section data-background="src/veille_exemple_fichier_backup_1.jpeg" data-background-size="contain">
+						<aside class="notes">
+							Collection de photo pour convacinre et expliquer des concepts
+						</aside>
+					</section>										
+				</section>
+
+				<!-- ## 🗃Classement -->
+				<!--
+					Classification
+					Taxonomie (tags)
+					Automatisation
+					Outils
+				-->				
+				<section>
+					<section>
+						<ol class="steps">
+							 <li class="fragment shrink">
+								 <span class="step-icon">🎯</span>
+								 <strong class="step-name">Le domaine</strong>
+							 </li>
+							 <li class="fragment shrink">
+								 <span class="step-icon">📡</span>
+								 <strong class="step-name">Système d'écoute</strong>
+							 </li>
+							 <li class="fragment shrink">
+								 <span class="step-icon">🎚</span>
+								 <strong class="step-name">Workflow de tri</strong>
+							 </li>	
+							 <li class="fragment grow">
+								 <span class="step-icon">🗃</span>
+								 <strong class="step-name">Classement</strong>
+							 </li>
+							 <li class="">
+								 <span class="step-icon">⏳</span>
+								 <strong class="step-name">L'épreuve du temps</strong>
+							 </li>
+							 <li class="">
+								 <span class="step-icon">💡</span>
+								 <strong class="step-name">Exploitation</strong>
+							 </li>
+						</ol>
+						<aside class="notes">
+							Le domaine défini, les oreilles grandes ouvertes, maintenant il faut faire du tri et définir quelle stratégie on met en place pour effectuer une sélection
+						</aside>
+					</section>
+					<section>
+						<h2>	
+							<span class="step-icon">🗃</span><br/>
+							Classement
+						</h2>
+						<aside class="notes">
+							<p>Une fois collecté, les informations que l'on désire garder doivent faire l'objet d'un classement.</p>
+						</aside>
+					</section>
+					<section>
+						<h2>🧠 Personal knowledge management</h2>
+						<aside class="notes">
+							Vaste sujet qui est finalement lié/connexe à la veille<br/>
+							on va toucher une partie du sujet, mais si ça vous intéresse je vous conseil de creuser !<br/>
+							c'est "personel" c'est dans le nom, et du coup toute les approches sont juste dès le moment qu'elles fonctionnent pour vous
+							sources : https://en.wikipedia.org/wiki/Personal_knowledge_management
+						</aside>
+					</section>
+					<section>
+						<ol class="steps">
+							<li class="fragment fade-up">
+								<span class="step-icon">📑</span>
+								<strong class="step-name">Systèmes de classement</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🔗</span>
+								<strong class="step-name">Liens et connexions</strong>
+							</li>
+							<li class="fragment fade-up">
+								<span class="step-icon">🌄</span>
+								<strong class="step-name">Visualisation</strong>
+							</li>
+						</ol>
+					</section>
+					<section>
+						<h3>📑 Systèmes de classement</h3>
+						<aside class="notes">
+							<br/>•	Choisir une méthode de classement adaptée : Optez pour une méthode qui vous convient, comme le classement par thème, par projet ou par type de contenu (documents, articles, etc.), afin de faciliter la navigation.
+							<br/>•	Utiliser des outils numériques : Intégrez des outils comme des gestionnaires de fichiers ou des applications de prise de notes qui permettent de créer des dossiers et des sous-dossiers pour une organisation claire.
+							<br/>•	Standardiser les noms de fichiers : Établissez une convention de nommage cohérente pour vos fichiers et notes, incluant des dates et des mots-clés pertinents, afin de faciliter la recherche et l'identification.						
+						</aside>
+					</section>
+					<section>
+						<h2>Category / Tags / Hiérarchisation</h2>
+						<h3 class="fragment">Exclusif / Ouvert</h3>
+						<aside class="notes">
+							On avait vu cette notion
+							<p>Suggestion de 2 modes de classification</p>
+							<p>Exclusif vs Ouvert</p>
+						</aside>
+					</section>
+					<section>
+						<h4>Définition de la taxonomie : Exemple CSS</h4>
+						<table style="font-size:0.6em;margin-top:1em;">
+							<tr class="fragment fade-in">
+								<td width="30%"><strong>Mots-clés</strong></td>
+								<td colspan="2">Layouting, animation, interactivity, UX, accessibility, responsive, print layout, performances, progressive enhancement, graceful degradation, typography, inspiration, visual-experience</td>
+							</tr>
+							<tr class="fragment fade-in">
+								<td><strong>Sous-domaines</strong></td>
+								<td colspan="2">
+									Mise en page, interactivité, design systems(styleguide), maintenance, collaboration design/dev
+								</td>
+							</tr>
+							<tr class="fragment fade-in">
+								<td><strong>Catégories</strong></td>
+								<td>
+									<ul>
+										<li>Layout</li>
+										<li>Typography</li>
+										<li>Animation</li>
+										<li>Media</li>
+										<li>Architecture</li>
+										<li>Color</li>
+										<li>Unit</li>
+									</ul>
+								</td>
+								<td>
+									<ul>
+										<li>
+											Dev
+										</li>
+										<li>
+											Design
+										</li>
+										<li>
+											Architecture
+										</li>
+										<li>
+											History
+										</li>
+									</ul>
+								</td>
+							</tr>			
+						</table>
+						<aside class="notes">
+							<p>En architecture de l'information, la définition d'une taxonomie crée des chapitres ou catégories unique et exclusive.</p>
+							<p>S'il on revient au choix du domaine, les sous-domaine peuvent représenter une catégorisation intéressante</p>
+							<p>Attention cependant à les rendre exclusif, donc : un URL sauvé dans votre système ne peut aller que dans une seule catégorie</p>
+						</aside>
+					</section>
+					<section data-background="src/css_book.jpg" data-background-size="60vmax">
+						<aside class="notes">
+							<p>Observer sur la structure d'un bouquin qui traite spécifiquement de votre domaine, par exemple, quels chapitres sont proposés.</p> 
+						</aside>
+					</section>
+					<section>
+						<h3>Nomenclature</h3>
+					</section>
+				
+					<section>
+						<h3>🔗 Liens et connexions</h3>
+						<aside class="notes">
+							<br/>•	Établir des relations entre les notes : Utilisez des hyperliens ou des références croisées pour relier des idées similaires ou complémentaires, ce qui renforce la compréhension et l'intégration des connaissances.
+							<br/>•	Créer des cartes mentales : Utilisez des cartes mentales pour visualiser les connexions entre différentes informations, facilitant ainsi la découverte de nouvelles idées et la structuration de la pensée.
+							<br/>•	Documenter les sources et les inspirations : Notez les sources d'informations et les inspirations pour chaque idée ou projet, ce qui permet de retracer les connexions et d'enrichir le réseau de connaissances.			
+						</aside>
+					</section>	
+					<section data-background="src/veille_obsidian_links.png" data-background-size="contain">
+						<aside class="notes">
+							Links
+						</aside>
+					</section>		
+					
+					<section>
+						<h3>lien bi-directionnel</h3>
+						<aside class="notes">
+							référence croisée<br/>
+							pourquoi le web n'a pas de lien bi-directionnel<br/>
+							c'est un choix<br/>
+							et probablement la raison du succès du web !<br/>
+							
+							En quoi c'est utile pour du PKM ?<br/>
+							source : https://maggieappleton.com/bidirectionals		
+						</aside>
+					</section>
+					<section data-background="src/veille_lien_bi-directionnel_web.webp" data-background-size="contain">
+						<aside class="notes">
+							web links
+						</aside>
+					</section>	
+					<section data-background="src/veille_lien_bi-directionnel_memex.jpg" data-background-size="contain">
+						<aside class="notes">
+							Vannevar even created a small informative diagram of this desk-bound vision. Marketing chops 101.
+						</aside>
+					</section>	
+					<section data-background="src/veille_lien_bi-directionnel_xanadu.png" data-background-size="contain">
+						<aside class="notes">
+							A design mockup of how Project Xanadu might visually connect pieces of text across multiple documents
+						</aside>
+					</section>	
+					<section>
+						<h3>🌄 Visualisation</h3>
+						<aside class="notes">
+							<br/>•	Utiliser des outils de visualisation : Adoptez des logiciels ou des applications de visualisation de données pour représenter graphiquement les informations, comme des diagrammes ou des infographies, facilitant ainsi la compréhension.
+							<br/>•	Adopter des tableaux et des graphiques : Créez des tableaux ou des graphiques pour synthétiser des données complexes, rendant l'information plus accessible et plus facile à analyser.
+							<br/>•	Intégrer des éléments visuels dans vos notes : Ajoutez des images, des icônes ou des couleurs dans vos notes pour rendre l'information plus attrayante et mémorable, ce qui aide à renforcer l'apprentissage.								
+						</aside>
+					</section>	
+					<section data-background="src/veille_obsidian_graphs.png" data-background-size="contain">
+						<aside class="notes">
+							graph visualisation
+						</aside>
+					</section>	
+				</section>
+
+
+				<!-- @@@@@@@@ -->
+				<!-- PRESENTATIONS🎙  -->
+				<!-- @@@@@@@@ -->
+				<section>
+					<section>
+						<h2>🚧</h2>
+						<h2>Exercice pratique nº3</h2>
+						<p>Sélectionner <mark>consciencieusement</mark> 1 signal</p>
+						<p>Lisez/écoutez/visionnez ;e attentivement</p>
+						<p>Préparez 3 slides pour le présenter à la classe</p>
+					</section>	
+					<section>
+						<h1>🎙</h1>
+					</section>
+					<section>
+						<h3>Compréhension de <code>git</code></h3>
+					</section>
+					<section data-background-image="src/git.png" data-background-color="white" data-background-size="contain">
+					</section>
+					<section>
+						<h3><code>git</code> ≠ <a href="https://github.com">github.com</a></h3>
+					</section>
+					<section data-background-image="src/linus.jpg" data-background-size="cover">
+						<aside class="notes">
+							Linus ne voulait pas utiliser Mercrurial<br/>
+							et plus non plus SVN<br/>
+							Du coup il a créé git
+						</aside>
+					</section>
+					<section data-background-image="src/fork_2024.png" data-background-size="contain">
+						<h3>
+							<a href="https://github.com/zufrieden/slides-veille-tech-heig-2026">github.com/zufrieden/slides-veille-tech-heig-2026</a>
+						</h3>
+					</section>
+					<section data-background-image="src/fork1.png" data-background-size="contain">
+					</section>
+					<section data-background-image="src/index_slides.png" data-background-size="contain">
+					</section>
+					<section data-background-image="src/fork2.png" data-background-size="contain">
+					</section>																													
+					<section>
+						<pre><code data-trim class="html"  data-line-numbers="1-4|5-9|10-20">
+<section>
+	<h2 class="student m53-X" id="mon_compte_github">Prénom Nom</h2>
+	<h2>mon domaine ...</h2>
+</section>
+<section>
+	<h2>Mon sujet</h2>
+	<h3>Ma source</h3>
+	<h3>Pourquoi ?</h3>
+</section>
+<section >
+	Slide 1
+</section>
+<section 
+	data-background-image="..."
+>
+	Slide 2
+</section>
+<section>
+	Slide 3
+</section>
+						</code></pre>
+					</section>
+					<section>
+						<pre><code data-trim class="html"  data-line-numbers="2|3-5">
+<section>
+	<h3>Slide 3</h3>
+	<aside class="notes">
+	vos notes de présentation
+	</aside>	
+</section>					
+						</code></pre>
+					</section>
+					<section>
+						<pre><code data-line-numbers="1">data-background-image="https://xyz/monimage.png"</code></pre>
+						<pre><code data-line-numbers="1">data-background-size="contain"</code></pre>
+						<pre><code data-line-numbers="1">data-background-size="cover"</code></pre>
+						<pre><code data-line-numbers="1">data-background-iframe="https://site.com"</code></pre>
+					</section>
+				</section>
+
+				<!-- @@@@@@@@@@ -->
+				<section>
+					<section>
+						<h2>Exemple</h2>
+					</section>	
+					<!-- Friederich Marc @@@M 34 -->
+					<section>
+						<h2 class="student m34" id="zufrieden">Friederich Marc</h2>
+						<h3>m34</h3>
+						<h2>HTML/CSS</h2>
+					</section>
+					<section>
+						<h2>L'utilisation d'une vidéo HDR pour surprendre</h2>
+						<h3>Source : <a href="https://mailchi.mp/datagif/132-cest-pareil-mais-en-mieux-15722204?e=[UNIQID]">Datagif</a></h3>
+						<h3>Pourquoi : C'est la première fois que je vois cette technique</h3>
+					</section>
+					<section >
+						<h3>Utilisation d'une vidéo en HDR</h3>
+						<h4>Placée derrière un PNG avec des "trous"</h4>
+					</section>
+					<section data-background-image="src/rest_of_world_hdr.png" 
+					data-background-size="contain">
+					</section>
+					
+					<section data-background-iframe="https://www.youtube.com/embed/kj7WGnUDaI4?si=Cus9CTx9PzuAaI0R" data-backgournd-interactive>
+						
+					</section>
+					
+					<section data-background-image="src/logitech_remote.png" data-background-size="contain">
+						
+					</section>
+					<section>
+						<h2>C'est parti</h2>
+					</section>	
+					
+					
+					
+				</section>	
+
+
+				<!-- ## Pour le prochain cours -->
+				<section data-background-color="#b300f9">
+					<h2>Pour le prochain cours</h2>
+					<p>
+						✅ Lister canaux et émetteur·ices<br/>
+						✅ Définition du classement<br/>
+						✅ Première description de votre système<br/>
+						✅ Trouver 3 signaux<br/>
+						✅ Avoir trouvé un signal d'une entreprise phare du domaine<br/>
+					</p>
+				</section>
+
+			</div>
+		</div>
+
+
+		<script src="dist/reveal.js"></script>
+		<script src="dist/plugin/notes.js"></script>
+		<script src="dist/plugin/markdown.js"></script>
+		<script src="dist/plugin/highlight.js"></script>
+		<script>
+			// More info about initialization & config:
+			// - https://revealjs.com/initialization/
+			// - https://revealjs.com/config/
+			Reveal.initialize({
+				hash: true,
+		
+				// Learn about plugins: https://revealjs.com/plugins/
+				plugins: [RevealMarkdown, RevealHighlight, RevealNotes],
+			});
+		</script>
+
+	</body>
+</html>
