@@ -1,0 +1,194 @@
+/**
+ * Zufrieden theme for reveal.js, based on the 'black' theme.
+ * The accent color is purple.
+ *
+ * reveal.js is Copyright (C) 2011-2024 Hakim El Hattab, http://hakim.se
+ */
+
+// Load utils
+@use 'sass:color';
+@use 'template/mixins' as mixins;
+
+$main-color: #f6edf8;
+$background-color: #1b0425;
+$active-color: #b300f9;
+$main-font: "'work sans', -apple-system, BlinkMacSystemFont, 'avenir next', avenir, 'helvetica neue', helvetica, ubuntu, roboto, noto, 'segoe ui', arial, sans-serif";
+
+// Inject theme variables (with some overrides)
+@use 'template/settings' with (
+	$background-color: $background-color,
+
+	$main-font: $main-font,
+	$main-color: $main-color,
+
+	$heading-font: $main-font,
+	$heading-color: $main-color,
+	$heading-font-weight: 600,
+	$heading-text-shadow: none,
+	$heading-text-transform: none,
+
+	$link-color: $active-color,
+	$link-color-hover: $main-color,
+	$selection-color: $background-color,
+	$selection-background-color: $main-color
+);
+
+// Inject the theme template
+@use 'template/theme';
+
+/* fonts */
+@font-face {
+	font-family: 'work sans';
+	font-style: normal;
+	font-display: fallback;
+	font-weight: 1 999;
+	src: local('Work-Sans'), url('fonts/WorkSans[wght].ttf') format('truetype-variations');
+}
+@font-face {
+	font-family: 'Departure';
+	font-style: normal;
+	font-display: fallback;
+	font-weight: 400;
+	src: local('Departure Mono'), url('fonts/DepartureMono-Regular.woff') format('woff');
+}
+
+// Change text colors against dark slide backgrounds
+@include mixins.dark-bg-text-color(#fff);
+
+.reveal strong {
+	font-weight: 900;
+}
+
+.reveal ol {
+	&.steps {
+		margin-top: 1em;
+		list-style-type: none;
+		display: flex;
+		flex-direction: row;
+		justify-content: space-around;
+		li {
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+		}
+	}
+}
+.step-icon {
+	font-size: 2em;
+}
+.step-name {
+	font-size: 0.4em;
+}
+
+mark {
+	display: inline-block;
+	padding: 0.2em;
+	border-radius: 0.6em;
+	background-color: $active-color;
+	color: $main-color;
+}
+
+#ikigai {
+	width: 50vh;
+
+	path {
+		stroke: #2a2734;
+		stroke-width: 0.5;
+	}
+	path.love {
+		fill: #ffff99;
+	}
+	path.love:hover {
+		fill: #ffff80;
+	}
+	path.needs {
+		fill: #ff9999;
+	}
+	path.needs:hover {
+		fill: #ff8080;
+	}
+	path.money {
+		fill: #9999ff;
+	}
+	path.money:hover {
+		fill: #8080ff;
+	}
+	path.skills {
+		fill: #99ff99;
+	}
+	path.skills:hover {
+		fill: #80ff80;
+	}
+	path.mission {
+		fill: #ffcc99;
+	}
+	path.mission:hover {
+		fill: #ffbf80;
+	}
+	path.vocation {
+		fill: #cc99cc;
+	}
+	path.vocation:hover {
+		fill: #c488c4;
+	}
+	path.profession {
+		fill: #99cccc;
+	}
+	path.profession:hover {
+		fill: #88c4c4;
+	}
+	path.passion {
+		fill: #ccff99;
+	}
+	path.passion:hover {
+		fill: #bfff80;
+	}
+	path.delight {
+		fill: #e6e699;
+	}
+	path.delight:hover {
+		fill: #e1e185;
+	}
+	path.excitement {
+		fill: #e6b3b3;
+	}
+	path.excitement:hover {
+		fill: #e0a0a0;
+	}
+	path.comfort {
+		fill: #b3b3cc;
+	}
+	path.comfort:hover {
+		fill: #a4a4c2;
+	}
+	path.satisfaction {
+		fill: #b3e6b3;
+	}
+	path.satisfaction:hover {
+		fill: #a0e0a0;
+	}
+	path.ikigai {
+		fill: #fff;
+	}
+	path.ikigai:hover {
+		fill: #f2f2f2;
+	}
+	text {
+		text-anchor: middle;
+		alignment-baseline: middle;
+		font-size: 5px;
+		font-weight: 500;
+		text-transform: uppercase;
+	}
+	text.small {
+		font-size: 4px;
+		font-weight: 400;
+		text-transform: none;
+	}
+	.lvl-3 text {
+		font-size: 2.5px;
+		font-weight: 200;
+		font-style: italic;
+		text-transform: none;
+	}
+}
